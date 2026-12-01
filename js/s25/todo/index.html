@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="style.css" />
+        <title>Document</title>
+    </head>
+    <body>
+        <div class="container">
+            <div class="box">
+                <input
+                    id="input-task"
+                    class="input-task"
+                    placeholder="Enter Your Task"
+                    onkeyup="addTodo(event)"
+                />
+                <button onclick="deleteAll()">Delete All</button>
+                <div id="todo-list"></div>
+            </div>
+        </div>
+
+        <script src="app.js"></script>
+    </body>
+</html>

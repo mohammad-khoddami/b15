@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <style>
+            body {
+                height: 100vh;
+                background: linear-gradient(
+                    14deg,
+                    rgba(60, 194, 33, 1) 0%,
+                    rgba(204, 127, 18, 1) 73%
+                );
+            }
+            .box {
+                width: 50px;
+                height: 50px;
+                background: linear-gradient(
+                    90deg,
+                    rgba(131, 58, 180, 1) 0%,
+                    rgba(253, 29, 29, 1) 50%,
+                    rgba(252, 176, 69, 1) 100%
+                );
+
+                animation-name: myAnimation;
+                animation-duration: 1s;
+                animation-delay: 200ms;
+                animation-timing-function: ease-out;
+                animation-iteration-count: infinite;
+                /* animation-direction: alternate; */
+                animation-fill-mode: forwards;
+                animation: myAnimation 5s 2s ease-in infinite;
+            }
+
+            @keyframes myAnimation {
+                from {
+                    transform: translateX(0);
+                }
+                to {
+                    transform: translateX(500px) scale(2);
+                    /* transform: rotate(1turn); */
+                }
+
+                /* 0% {
+                    transform: translate(0);
+                }
+                25% {
+                    transform: translate(200px, 0) scale(1.5);
+                }
+                50% {
+                    transform: translate(200px, 200px) rotate(90deg);
+                }
+                75% {
+                    transform: translate(0, 200px) scale(1.5);
+                }
+                100% {
+                    transform: translate(0, 0);
+                } */
+            }
+        </style>
+    </head>
+    <body>
+        <div class="box">Box</div>
+    </body>
+</html>

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <style>
+            .text-red {
+                color: purple;
+            }
+            .text-yellow {
+                color: yellow;
+            }
+            .my-h {
+                color: orange;
+            }
+            .my-new-h {
+                color: blue;
+            }
+            .my-font {
+                font-size: 30px;
+            }
+
+            #user-card {
+                border: 1px solid gray;
+                border-radius: 10px;
+                padding: 0 20px;
+                padding-bottom: 20px;
+                width: fit-content;
+                background-color: #ececec;
+                box-shadow: 1px 1px 1px 1px gray;
+                position: relative;
+
+                .user-data {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 20px;
+                }
+
+                .user-score {
+                    display: block;
+                }
+                .user-address {
+                    font-size: 12px;
+                }
+                .delete-btn {
+                    background-color: rgb(180, 21, 21);
+                    color: white;
+                    border-radius: 5px;
+                    padding: 5px;
+                    border: none;
+                    position: absolute;
+                    bottom: 20px;
+                    right: 20px;
+                    cursor: pointer;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <!-- <p><b>This is p1</b></p>
+        <p>This is p2</p>
+        <img src="./assets/headphone.webp" alt="headphone" />
+        <h2 class="my-h">This is H2</h2>
+        <h3 class="my-h">This is H3</h3>
+        <h3 id="h3">This is id h3</h3> -->
+
+        <input id="name" value="asal" />
+        <p id="new-p">This is new P</p>
+        <ul id="students"></ul>
+
+        <div id="user-card"></div>
+
+        <script src="./app.js"></script>
+    </body>
+</html>

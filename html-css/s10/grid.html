@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <style>
+            .wrapper {
+                height: 100vh;
+                display: grid;
+                grid-template-columns: repeat(
+                    8,
+                    50px
+                ); /*100px 100px 100px 100px*/
+                grid-template-rows: repeat(8, 50px);
+                gap: 10px;
+            }
+
+            .box1 {
+                background-color: red;
+                /* grid-row-start: 1;
+                grid-column-start: 4;
+                grid-row-end: 2;
+                grid-column-end: 5; */
+
+                /* grid-row: 1 / 2;
+                grid-column: 4 / 5; */
+
+                grid-area: 5/3/8/4;
+            }
+            .box2 {
+                background-color: blue;
+                grid-area: 5/4/8/5;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="wrapper">
+            <!-- <div>Box1</div>
+            <div>Box2</div>
+            <div>Box3</div>
+            <div>Box4</div>
+            <div>Box5</div>
+            <div>Box6</div> -->
+            <div class="box1"></div>
+            <div class="box2"></div>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,68 @@
+@font-face {
+    font-family: "zoomit";
+    src: url(./assets/zoomit.woff2);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "zoomit";
+}
+
+body {
+    background-color: green;
+    padding-top: 80px;
+}
+
+.container {
+    background-color: white;
+    width: 300px;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.logo {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+form {
+    label {
+        display: block;
+        margin-bottom: 8px;
+    }
+    .form-item {
+        margin-bottom: 16px;
+    }
+    input {
+        width: 100%;
+        height: 32px;
+        background-color: #e5e5e5;
+        border: 0;
+        outline: none;
+        border-radius: 5px;
+        padding: 0 8px;
+    }
+    .birthdate {
+        display: inline-block;
+        width: 32%;
+    }
+    input[type="checkbox"] {
+        width: 16px;
+        height: 16px;
+    }
+    .btn {
+        background-color: rgb(122, 47, 192);
+        color: white;
+        width: 100%;
+        height: 30px;
+        border: none;
+        margin-top: 16px;
+        border-radius: 4px;
+    }
+    .btn:hover {
+        cursor: pointer;
+    }
+}

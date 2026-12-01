@@ -1,0 +1,6 @@
+#error-box {
+    background-color: rgb(255, 128, 128);
+    .error-text {
+        color: rgb(161, 4, 4);
+    }
+}

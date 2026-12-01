@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <style>
+            p:active {
+                color: red;
+            }
+            button:active {
+                background-color: red;
+                font-size: 28px;
+            }
+            input[type="checkbox"] {
+                width: 32px;
+                height: 32px;
+                border-radius: 8px;
+                appearance: none;
+                border: 1px solid red;
+            }
+            input[type="checkbox"]:checked {
+                background-color: red;
+            }
+            div:empty {
+                width: 100px;
+                height: 100px;
+                background-color: red;
+            }
+
+            /* li:last-child {
+                color: red;
+            }
+            li:first-child {
+                color: green;
+            }
+            li:nth-child(2n + 2) {
+                color: orange;
+            } */
+            li:not(:last-child) {
+                color: red;
+            }
+            .link:visited {
+                background-color: red;
+            }
+            p::first-letter {
+                color: red;
+            }
+        </style>
+    </head>
+    <body>
+        <p>This is a paragraph</p>
+        <button>Click on me</button>
+        <input type="checkbox" />
+        <div>
+            <p>fvndfknkfdsn</p>
+        </div>
+        <div></div>
+        <ul>
+            <li>item1</li>
+            <li>item2</li>
+            <li>item3</li>
+            <li>item4</li>
+            <li>item5</li>
+            <li>item6</li>
+        </ul>
+        <a href="#" class="link">Google</a>
+        <a href="http://google.com" class="link">ffs</a>
+    </body>
+</html>

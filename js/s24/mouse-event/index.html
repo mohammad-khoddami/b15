@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <style>
+            .header {
+                border: 1px solid black;
+            }
+            .category {
+                width: fit-content;
+            }
+            .cat-items {
+                border: 1px solid black;
+                width: fit-content;
+                display: none;
+            }
+            .hide {
+                display: none;
+            }
+            .show {
+                display: block;
+            }
+        </style>
+    </head>
+    <body>
+        <!-- <h1
+            onmouseenter="handleEnter(event)"
+            onmouseleave="handleLeave(event)"
+            class="header"
+        >
+            Hello my friend
+        </h1> -->
+        <div
+            class="category"
+            onmouseenter="handleEnter()"
+            onmouseleave="handleLeave()"
+        >
+            <p>categories</p>
+            <ul id="cat" class="cat-items">
+                <li>mobile</li>
+                <li>laptop</li>
+                <li>headphone</li>
+                <li>mouse</li>
+                <li>keyboard</li>
+            </ul>
+        </div>
+        <script src="./app.js"></script>
+    </body>
+</html>

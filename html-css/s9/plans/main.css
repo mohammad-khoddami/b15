@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Montserrat";
+}
+
+.container {
+    background-color: #b3516a;
+    height: 100vh;
+
+    .header {
+        text-align: center;
+        padding: 40px 0;
+    }
+}
+
+.card {
+    background-color: #4d3b51;
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    width: 250px;
+
+    ul {
+        line-height: 30px;
+        align-self: start;
+        margin-left: 25px;
+
+        li::marker {
+            color: red;
+        }
+    }
+
+    .price {
+        font-size: 28px;
+    }
+}
+
+.plans {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
