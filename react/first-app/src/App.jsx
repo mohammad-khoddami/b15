@@ -1,11 +1,14 @@
-import Text from "./text";
+// import Text from "./text";
+
+import UserCard from "./UserCard";
 
 export default function App() {
     return (
-        <div>
-            <h1>Hello</h1>
-            <Text />
-        </div>
+        // <div>
+        //     <h1>Hello</h1>
+        //     <Text />
+        // </div>
+        <UserCard />
     );
 }
 
