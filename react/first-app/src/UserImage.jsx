@@ -1,3 +1,3 @@
-export default function UserImage() {
-    return <img src="../public/favicon.svg" alt="image" className="w-8 h-8" />;
+export default function UserImage({ image }) {
+    return <img src={image} alt="image" className="w-8 h-8" />;
 }

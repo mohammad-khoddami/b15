@@ -1,3 +1,3 @@
-export default function UserFullname() {
-    return <h2 className="text-lg font-bold">Mohammad Khoddami</h2>;
+export default function UserFullname(props) {
+    return <h2 className="text-lg font-bold">{props.fullname}</h2>;
 }

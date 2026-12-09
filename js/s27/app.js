@@ -93,3 +93,19 @@ a = 10;
 //     return a + b;
 // };
 // const sum = (a, b) => a + b;
+
+// const user = {
+//     firstname: "asal",
+//     lastname: "dolatshahi",
+// };
+
+// const { firstname, lastname } = user;
+
+// console.log(firstname, lastname);
+
+const arr = ["asal", "faezeh"];
+
+const [firstUser, secondUser] = arr;
+const [, sUser] = arr;
+
+console.log(firstUser, secondUser);
