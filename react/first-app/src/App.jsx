@@ -1,5 +1,7 @@
 // import Text from "./text";
 
+import BoxColor from "./boxColor";
+import Counter from "./counter";
 import Dashboard from "./dashboard";
 import UserCard from "./UserCard";
 
@@ -65,16 +67,30 @@ const userList = [
 // let isLogin = false;
 
 export default function App() {
+    // function sayHello() {
+    //     console.log("Hello");
+    // }
+
+    // function printText(e) {
+    //     console.log(e.target.value);
+    // }
+
     return (
         // <div>
         //     <h1>Hello</h1>
         //     <Text />
         // </div>
-        <div className="p-4 grid grid-cols-4 gap-4">
-            {userList.map((item, i) => {
-                return <UserCard key={i} user={item} />;
-            })}
-        </div>
+        <>
+            <Counter />
+            <BoxColor />
+            <div className="p-4 grid grid-cols-4 gap-4">
+                {userList.map((item, i) => {
+                    return <UserCard key={i} user={item} />;
+                })}
+                {/* <button onClick={sayHello}>Click</button>
+            <input onChange={printText} /> */}
+            </div>
+        </>
         // <div>
         //     <Dashboard isLogin={isLogin} />
         // </div>
