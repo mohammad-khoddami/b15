@@ -1,3 +1,4 @@
+import SubDetails from "./subDetails";
 import UserDetails from "./UserDetails";
 import UserHeading from "./UserHeading";
 import UserImage from "./UserImage";
@@ -43,6 +44,12 @@ export default function UserCard({ user }) {
                 }}
                 address="Hamilton Street"
             />
+            <SubDetails>
+                {user.phoneNumber && (
+                    <span>PhoneNumber: {user.phoneNumber}</span>
+                )}
+                {user.income && <span>Income: {user.income}</span>}
+            </SubDetails>
         </div>
     );
 }

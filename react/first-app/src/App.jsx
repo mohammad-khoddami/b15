@@ -13,6 +13,7 @@ const userList = [
         city: "LA",
         email: "example@gmail.com",
         image: "../public/favicon.svg",
+        phoneNumber: "0217541235",
     },
     {
         fullname: "Mohammad Khoddami",
@@ -21,6 +22,7 @@ const userList = [
         city: "London",
         email: "example@gmail.com",
         image: "../public/favicon.svg",
+        phoneNumber: "0217541235",
     },
     {
         fullname: "Mohammad Khoddami",
@@ -29,6 +31,7 @@ const userList = [
         city: "London",
         email: "example@gmail.com",
         image: "../public/favicon.svg",
+        phoneNumber: "0217541235",
     },
     {
         fullname: "Mohammad Khoddami",
@@ -37,6 +40,7 @@ const userList = [
         city: "London",
         email: "example@gmail.com",
         image: "../public/favicon.svg",
+        income: 1200,
     },
     {
         fullname: "Mohammad Khoddami",
@@ -45,6 +49,7 @@ const userList = [
         city: "LA",
         email: "example@gmail.com",
         image: "../public/favicon.svg",
+        income: 1200,
     },
     {
         fullname: "Mohammad Khoddami",
